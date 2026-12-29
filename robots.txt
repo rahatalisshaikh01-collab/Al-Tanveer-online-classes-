@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rahatalisshaikh01-collab.github.io/Al-Tanveer-online-classes-/sitemap.xml
